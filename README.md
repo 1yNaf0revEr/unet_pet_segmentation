@@ -10,11 +10,10 @@ conda activate unet_pet
 pip install -r requirements.txt
 ```
 ## 2. 训练三种损失函数并可视化
-
+对比并可视化：
 ```bash
 python src/compare_losses.py --epochs 30 --batch-size 8 --img-size 128 --base-channels 32 --logger swanlab --tracking-project unet-pet-segmentation
 ```
-本地可视化：
 
 本地绘制训练曲线
 ```bash
