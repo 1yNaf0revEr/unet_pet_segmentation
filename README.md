@@ -34,19 +34,3 @@ python src/visualize.py --checkpoint outputs/compare/ce_dice/best_model.pt --dat
 每张图从左到右分别是：原图、真实 mask、预测 mask。
 
 
-## SwanLab / W&B 可视化记录
-本项目已在训练脚本中加入可选实验记录功能，默认不启用。启用后会把每个 epoch 的训练指标上传到 SwanLab 或 W&B，包括：
-- train/loss
-- train/pixel_acc
-- train/mIoU
-- train/mean_dice
-- val/loss
-- val/pixel_acc
-- val/mIoU
-- val/mean_dice
-- lr
-- test/loss
-- test/pixel_acc
-- test/mIoU
-- test/mean_dice
-
